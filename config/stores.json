@@ -1,5 +1,5 @@
 {
-  "VERSION": 874218,
+  "VERSION": 554455,
   "data": [
     {
       "name": "Ahmedabad Showroom ",
@@ -2201,7 +2201,7 @@
     {
       "name": "Mumbai (Bandra) Showroom",
       "key": "mumbai-bandra-showroom",
-      "status": 1,
+      "status": 0,
       "email": {
         "primary": "pccmumbai@pcchandraindia.com",
         "other": []
